@@ -1,0 +1,25 @@
+﻿Referencias,Cantidad,Valor,Huella,Notas
+C1 C8 C4,3,100nF,C_Disc_P2.54mm,
+C2 C3,2,1uF,C_Rect_P5.08mm,
+C5,1,10uF 50V,CP_Radial_D6.3mm_P2.50mm,
+C6,1,22uF 16V,CP_Radial_D5.0mm_P2.00mm,
+D1 D2,2,1N5819,D_DO-41_P10.16mm_Horizontal,Evita retroalimentar USB; Proteccion polaridad inversa
+D3,1,LED rojo,LED_D5.0mm,
+D4,1,LED verde,LED_D5.0mm,
+D5,1,P6KE33A,D_DO-15_P10.16mm_Horizontal,TVS 33V
+F1,1,PTC 0.5A 60V,Fuse_Radial_P5.08mm,
+Q1 Q2,2,BC547,TO-92_Inline,Pines C-B-E (cara plana al frente)
+R1 R6,2,10k,R_Axial_DIN0207_P2.54mm_Vertical,
+R11,1,330,R_Axial_DIN0207_P2.54mm_Vertical,
+R2 R7,2,20k,R_Axial_DIN0207_P2.54mm_Vertical,
+R3 R9 R10 R12,4,1k,R_Axial_DIN0207_P2.54mm_Vertical,
+R4 R5,2,2.2k,R_Axial_DIN0207_P2.54mm_Vertical,
+R8,1,100,R_Axial_DIN0207_P2.54mm_Vertical,
+T1,1,Entrada 24V,TerminalBlock_5.08mm_1x02,"Borne 5.08mm: +24V (tras fusible general), GND"
+T2,1,Acelerador,TerminalBlock_5.08mm_1x03,"Rojo +5V, verde/blanco senal, negro GND"
+T3,1,Switch sentido,TerminalBlock_5.08mm_1x02,Switch entre pin1 y GND
+T4,1,Salida a driver,TerminalBlock_5.08mm_1x04,"GND, VR(0-5V), Z/F(sentido), STOP/BRAKE"
+U1,1,ESP32-DevKitC 38 pines,ESP32_DevKitC_38P_2x19_P2.54,"Socket hembra 2x 1x19. GPIO36=acelerador, 25=switch, 22=PWM velocidad, 21=sentido, 18=stop, 19=LED falla"
+U2,1,TSR 1-2450,SIP-3_P2.54mm_TSR1-2450,"Reemplazo pin a pin del 7805, 24V->5V"
+U3,1,MCP6002,DIP-8_W7.62mm_Socket,Opamp rail-to-rail. A: ganancia 1.5. B: seguidor sin uso
+H1 H2 H3 H4,4,M3,MountingHole_3.2mm_M3,Agujeros de montaje

@@ -34,8 +34,11 @@ jobs:
           cache: gradle
           cache-dependency-path: app-obd/**/*.gradle*
 
-      - name: Preparar Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Preparar Android SDK (API 35)
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses > /dev/null
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Tests del núcleo OBD (obd-core)
         run: ./gradlew --no-daemon :obd-core:test
